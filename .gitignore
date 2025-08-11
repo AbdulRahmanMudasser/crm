@@ -1,0 +1,24 @@
+# PHP dependencies
+/vendor/
+
+# Composer lock file if not needed
+composer.lock
+
+# Node dependencies
+/node_modules/
+
+# Cache and logs
+/application/cache/
+/application/logs/
+*.log
+
+# Build or dist folders
+/public/dist/
+/public/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env/config
+.env
